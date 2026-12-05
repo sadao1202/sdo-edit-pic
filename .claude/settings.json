@@ -5,6 +5,15 @@
   "permissions": {
     "ask": ["Bash(gh pr merge *)"]
   },
+  "sandbox": {
+    "excludedCommands": [
+      "git push origin dev/*",
+      "git push -u origin dev/*",
+      "git push --set-upstream origin dev/*",
+      "git fetch *",
+      "git pull *"
+    ]
+  },
   "env": {
     "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH": "1"
   },
@@ -15,7 +24,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 -I /home/sadao/claude-config/hooks/guard-git-commit.py"
+            "command": "python3 -I /home/sadao/claude-config/hooks/guard-git.py"
           }
         ]
       }
