@@ -1,0 +1,24 @@
+{
+  "enabledPlugins": {
+    "dev-plugin@sadao-marketplace": true
+  },
+  "permissions": {
+    "ask": ["Bash(gh pr merge *)"]
+  },
+  "env": {
+    "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH": "1"
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I /home/sadao/claude-config/hooks/guard-git-commit.py"
+          }
+        ]
+      }
+    ]
+  }
+}

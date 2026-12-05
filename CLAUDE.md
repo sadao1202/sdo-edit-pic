@@ -60,3 +60,7 @@ cmake --build build -j
 - タグは既存と同じ `vX.Y.Z` 形式。機能追加はminor更新（例: v0.2.0 → v0.3.0）を想定。
 - タイトルは `vX.Y.Z - 機能概要`。
 - ビルドしたexeを添付する（`gh release create`）。
+
+## 開発フロー
+@~/claude-config/dev-rules/dev-flow.md
+@~/claude-config/dev-rules/git-workflow.md
